@@ -281,4 +281,4 @@ Este proyecto se distribuye bajo la licencia **MIT** (Heredad de Laravel)
 
 ---
 
-<p align="center"><b>© 2025 Clínica MV | Desarrollado por Sebastián Rodríguez</b></p>
+<p align="center"><b>© 2026 Clínica MV | Desarrollado por Rocío Gordo</b></p>
