@@ -176,4 +176,4 @@ Para adaptar Bootstrap “success” a tu tema en la landing:
 - **Modales de CRUD** (usuarios, pacientes, especialistas, citas) con cabecera coloreada vía `ConfiguracionService`.
  ---
 
- <p align="center"><b>© 2025 Clínica MV | Desarrollado por Sebastián Rodríguez</b></p>
+ <p align="center"><b>© 2026 Clínica MV | Desarrollado por Rocío Gordo</b></p>
