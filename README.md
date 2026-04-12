@@ -332,5 +332,5 @@ php artisan serve
 ```
 ---
 
-<p align="center"><b>© 2025 Clínica MV | Desarrollado por Sebastián Rodríguez</b></p>
+<p align="center"><b>© 2026 Clínica MV | Desarrollado por Rociío Gordo Díaz</b></p>
 
